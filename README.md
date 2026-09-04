@@ -23,8 +23,6 @@ New virsion of my web [deba](https://dp0000000004-eng.github.io/deba) with react
 - CSS
 - React.js
 
-## Pull Request-
-- Welcome to Everybody❤️
 
 
 #### Let's connect!
