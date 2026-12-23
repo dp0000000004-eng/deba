@@ -5,8 +5,7 @@ import ReactDOM from "react-dom/client"
 export function WebDev() {
     const webExpList = [
         "Designed and built a personal portfolio with a clean UI and responsive layout.",
-        "Making Mini game because i am a game lover.",
-        "Never tired when wrote bunch lines of .js script",
+        "Making Mini game because i love video games.",
         "Focused on writing cleaner, more readable code and shipping small improvements weekly."
     ]
 
