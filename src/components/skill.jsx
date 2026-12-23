@@ -10,7 +10,7 @@ const Skill = () => {
             <div className="experience-content">
                 <h3 className="experience-role">What I am currently working with</h3>
                 <ul className="experience-points">
-                <li>Python for scripting, logic building, and small project development.</li> 
+                <li>Python for scripting, logic building, and real world project development.</li> 
                 </ul>
             </div>
         </section>

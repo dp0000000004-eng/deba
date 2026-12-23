@@ -4,7 +4,7 @@ import ReactDOM from "react-dom/client"
 function AboutArt() {
 
     const hobbyList = [
-        "Build stronger real-world projects that solve practical student-level problems.",
+        "Build stronger real-world projects that solve practical problems.",
         "Grow from beginner projects to internship-ready development work."
     ]
 

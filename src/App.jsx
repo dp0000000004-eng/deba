@@ -1,3 +1,4 @@
+import Snowfall from "react-snowfall";
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -17,6 +18,11 @@ function App() {
 
   return (
     <div>
+      <Snowfall
+        color="#dee4fd"
+        snowflakeCount={100}
+        style={{ position: "fixed", inset: 0, zIndex: 9999, pointerEvents: "none" }}
+      />
         <HeadSection />
       <main className="page">
         
